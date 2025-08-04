@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Artigos</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <h1>📰 Artigos</h1>
+    <nav>
+      <a href="index.html">Início</a>
+      <a href="livros.html">Livros</a>
+      <a href="artigo.html">Artigos</a>
+    </nav>
+  </header>
+  <main>
+    <div class="card"><h3>Sociedade e Simulação</h3><p>Como as redes sociais moldam nossa percepção do real.</p></div>
+    <div class="card"><h3>A Ética do Silêncio</h3><p>Sobre a força revolucionária da quietude.</p></div>
+  </main>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Biblioteca Fictícia</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <h1>📚 Biblioteca Fictícia</h1>
+    <nav>
+      <a href="index.html">Início</a>
+      <a href="livros.html">Livros</a>
+      <a href="artigo.html">Artigos</a>
+    </nav>
+  </header>
+
+  <main>
+    <h2>Destaques</h2>
+    <div id="destaques"></div>
+  </main>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Livros</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <h1>📖 Livros</h1>
+    <nav>
+      <a href="index.html">Início</a>
+      <a href="livros.html">Livros</a>
+      <a href="artigo.html">Artigos</a>
+    </nav>
+  </header>
+  <main>
+    <div class="card"><h3>O Enigma da Consciência</h3><p>Uma exploração filosófica sobre o que nos torna humanos.</p></div>
+    <div class="card"><h3>A Máquina e o Moral</h3><p>Um debate imaginário entre um robô e um monge.</p></div>
+  </main>
+</body>
+</html>
